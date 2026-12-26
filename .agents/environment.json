@@ -1,0 +1,3 @@
+{
+  "install": "pkgs=\"\"; command -v java >/dev/null 2>&1 && command -v javac >/dev/null 2>&1 || pkgs=\"$pkgs openjdk-21-jdk\"; command -v node >/dev/null 2>&1 || pkgs=\"$pkgs nodejs\"; [ -x /usr/bin/python3 ] || pkgs=\"$pkgs python3\"; if [ -n \"$pkgs\" ]; then sudo env DEBIAN_FRONTEND=noninteractive apt-get update && sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends $pkgs; fi && java -version && javac -version && node -v && /usr/bin/python3 --version"
+}
